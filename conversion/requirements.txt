@@ -1,0 +1,12 @@
+numpy
+math
+csv
+copy
+json
+yaml
+torch==2.9
+torchvision==0.24
+tensorflow
+tqdm
+litert-torch
+

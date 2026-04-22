@@ -1,0 +1,15 @@
+header: "base_ft_config"
+params:
+  epochs: 3
+  batch_size: 16
+  optimizer:
+    name: "sgd"
+    cfg:
+      lr: 0.001
+      weight_decay: 0.05
+      momentum : 0.8
+    scheduler:
+      name: "cosineannealing"
+      cfg:
+        eta_min: 0.00001
+        T_max: 30

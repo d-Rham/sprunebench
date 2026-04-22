@@ -1,0 +1,5 @@
+time python run.py --mode prune --load_from runs/models/finetuned/cifar10_resnet34_finetune/cifar10_resnet34_finetune.pth --dataset cifar10 --train_config configs/baseFTConfig --method l1 --prune_rate 0.3
+time python run.py --mode prune --load_from runs/models/finetuned/cifar10_resnet34_finetune/cifar10_resnet34_finetune.pth --dataset cifar10 --train_config configs/baseFTConfig --method fpgm --prune_rate 0.3
+time python run.py --mode prune --load_from runs/models/finetuned/cifar10_resnet34_finetune/cifar10_resnet34_finetune.pth --dataset cifar10 --train_config configs/baseFTConfig --method group_norm --prune_rate 0.3
+time python run.py --mode prune --load_from runs/models/finetuned/cifar10_resnet34_finetune/cifar10_resnet34_finetune.pth --dataset cifar10 --train_config configs/baseFTConfig --method taylor --prune_rate 0.3
+time python run.py --mode prune --load_from runs/models/finetuned/cifar10_resnet34_finetune/cifar10_resnet34_finetune.pth --dataset cifar10 --train_config configs/baseFTConfig --method hessian --prune_rate 0.3

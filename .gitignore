@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data / outputs
+*.json
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pt
+*.pth
+data/
+outputs/
+logs/
+debug/
